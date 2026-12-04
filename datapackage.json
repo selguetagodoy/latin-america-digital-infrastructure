@@ -80,6 +80,14 @@
       "mediatype": "text/csv",
       "bytes": 4753,
       "git_blob_sha": "fd6ce16deb957ea70209cb930c529ade811ca716"
+    },
+    {
+      "name": "chile-subtel-context-2026q3",
+      "path": "data/chile_subtel_context_2026q3.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 4761,
+      "git_blob_sha": "796b06fc0b8053ac9adc770945677cff3a89ac77"
     }
   ]
 }

@@ -112,3 +112,6 @@ MIT for repository code. Third-party source data remain subject to the terms of 
 - [Chile State Institutional Map](https://selguetagodoy.github.io/dataset-chile-state-institutional-map.html) — institutional structure for regulatory and public-affairs analysis.
 - [Stakeholder Routes Chile](https://selguetagodoy.github.io/dataset-stakeholder-routes-chile.html) — decision routes for regulation and infrastructure projects.
 
+## Chile: September 2026 administrative context
+
+[Supplementary national indicators](data/chile_subtel_context_2026q3.csv) (22 indicators, SUBTEL). These are country-specific and not substituted into the eight-market comparable benchmark. Source: https://www.subtel.gob.cl/estudios-y-estadisticas/internet/. [Upstream data and provenance](https://github.com/selguetagodoy/Chile-Digital-Inclusion/blob/main/data/subtel_sector_2026/sector_snapshot_2026q3.csv).
